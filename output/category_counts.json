@@ -1,8 +1,8 @@
 {
-  "foundation_model": 528,
-  "remote_sensing": 512,
-  "geo_reasoning": 347,
-  "ocean": 391,
-  "fish_plankton": 80,
-  "ship_trajectories": 42
+  "foundation_model": 543,
+  "remote_sensing": 521,
+  "geo_reasoning": 349,
+  "ocean": 397,
+  "fish_plankton": 81,
+  "ship_trajectories": 43
 }

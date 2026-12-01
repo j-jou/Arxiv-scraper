@@ -37528,7 +37528,8 @@
       "LLM",
       "LVM"
     ],
-    "applications": []
+    "applications": [],
+    "is_recent": false
   },
   {
     "title": "How Does SAM-3 Adapt? Capacity, Update Geometry, and Domain Transfer",
@@ -37546,7 +37547,8 @@
     "architectures": [],
     "applications": [
       "Segmentation"
-    ]
+    ],
+    "is_recent": false
   },
   {
     "title": "DARWIN: a Geospatial Foundation Model for Marine Intelligence",
@@ -37567,7 +37569,8 @@
     "applications": [
       "Detection",
       "Anomaly Detection"
-    ]
+    ],
+    "is_recent": false
   },
   {
     "title": "Reinforcement-Aligned Probabilistic Weather Forecasting with Discrete Tokens",
@@ -37594,7 +37597,8 @@
     "applications": [
       "Forecast",
       "Reinforcement Learning"
-    ]
+    ],
+    "is_recent": false
   },
   {
     "title": "From Geographic Memory to Spatial Generalization in Large Language Models",
@@ -37617,7 +37621,8 @@
     ],
     "applications": [
       "Forecast"
-    ]
+    ],
+    "is_recent": false
   },
   {
     "title": "Rethinking Perceptual Similarity for Remote Sensing: Multi-Layer Attention Scoring and Human Preference Benchmarking",
@@ -37637,7 +37642,8 @@
     "architectures": [],
     "applications": [
       "Super-Resolution"
-    ]
+    ],
+    "is_recent": false
   },
   {
     "title": "ZoionNET: Low-Power Animal Intrusion Detection Using an Acoustic Deep-Learning Classifier for a Cellular Remote-Sensing System",
@@ -37657,7 +37663,8 @@
       "remote_sensing"
     ],
     "architectures": [],
-    "applications": []
+    "applications": [],
+    "is_recent": false
   },
   {
     "title": "SWIR-cGAN: Synthesizing SWIR Bands Using VNIR Imagery from CBERS and AMAZONIA-1",
@@ -37676,7 +37683,8 @@
       "UNET",
       "GAN"
     ],
-    "applications": []
+    "applications": [],
+    "is_recent": false
   },
   {
     "title": "Illusion of Explainability: A Sanity Check for Spectral Band Attribution in Satellite Time-Series Crop Classification",
@@ -37697,7 +37705,8 @@
     "applications": [
       "Segmentation",
       "Classification"
-    ]
+    ],
+    "is_recent": false
   },
   {
     "title": "SONATI: Spatio-temporal ocean neighbourhood asymmetric transformer for imputation of sparse, tabular data with uncertainty",
@@ -37716,7 +37725,8 @@
     "architectures": [
       "Transformer"
     ],
-    "applications": []
+    "applications": [],
+    "is_recent": false
   },
   {
     "title": "OceanCoder: A Verification-Guided Large Language Model for Automated Simulation Modelling in Ocean Engineering",
@@ -37737,7 +37747,8 @@
     "architectures": [
       "LLM"
     ],
-    "applications": []
+    "applications": [],
+    "is_recent": false
   },
   {
     "title": "Approximate Adjoint Models for Memory and Compute-Efficient Online Learning of Hybrid Models",
@@ -37754,7 +37765,8 @@
       "ocean"
     ],
     "architectures": [],
-    "applications": []
+    "applications": [],
+    "is_recent": false
   },
   {
     "title": "QuantAtlas-OM: Taming Neural Spectral Bias in Long-Horizon Spatiotemporal Ocean Dynamics",
@@ -37780,7 +37792,8 @@
     "architectures": [],
     "applications": [
       "Forecast"
-    ]
+    ],
+    "is_recent": false
   },
   {
     "title": "Learning Calibrated and Samplable Predictive Distributions of Surface-Ocean $\u0394p$CO$_2$ Using Tabular Diffusion Models",
@@ -37801,7 +37814,8 @@
     "architectures": [],
     "applications": [
       "Forecast"
-    ]
+    ],
+    "is_recent": false
   },
   {
     "title": "Evaluating the Effectiveness of Location Encoding Methods for Species Distribution Modelling",
@@ -37816,7 +37830,8 @@
       "fish_plankton"
     ],
     "architectures": [],
-    "applications": []
+    "applications": [],
+    "is_recent": false
   },
   {
     "title": "MKA: Evaluating Multimodal Knowledge Agents on end-to-end professional tasks",
@@ -37860,7 +37875,8 @@
       "geo_reasoning"
     ],
     "architectures": [],
-    "applications": []
+    "applications": [],
+    "is_recent": false
   },
   {
     "title": "ABSClaw: From Invented Worlds to Reality-Grounded Social Simulation",
@@ -37882,7 +37898,8 @@
     "architectures": [
       "LLM"
     ],
-    "applications": []
+    "applications": [],
+    "is_recent": false
   },
   {
     "title": "MAPS: A Multimodal Agentic Framework for POI Data Production Based on Crowdsourced Street-view Imagery",
@@ -37907,7 +37924,8 @@
     "architectures": [
       "LVM"
     ],
-    "applications": []
+    "applications": [],
+    "is_recent": false
   },
   {
     "title": "Metadata-Driven AI: An Architectural Pattern for Sustainable Data Analysis with LLMs",
@@ -37919,6 +37937,626 @@
     ],
     "published": "2026-11-18",
     "abstract": "Large Language Models (LLMs) let users analyse data in natural language, either by giving the data to the model to read directly or by having the model generate code to process it. Both routes send the data, or fragments of it, to the model; both pay for inference on every run; and the code a model writes to answer a question is usually discarded once the question is answered. We present Metadata-Driven AI, an architectural pattern that keeps the data away from the model and turns each analysis into a reusable program. Only metadata (not the actual data) crosses a one-way inference boundary to the LLM. The program the LLM returns runs next to the data and is kept, so that inference is paid once per analysis rather than once per run. We describe the pattern together with a simple cost model, a measurement of how little information crosses the boundary on public datasets, and a benchmark showing that a small, locally hosted model can serve as the generator. We illustrate the pattern on three applications, each built on a different implementation of it: geospatial photovoltaic prospection over live public APIs, extraction of portfolio positions from bank statements, and a conversational assistant over smart-city dashboards.",
+    "categories": [
+      "geo_reasoning"
+    ],
+    "architectures": [
+      "LLM"
+    ],
+    "applications": [],
+    "is_recent": false
+  },
+  {
+    "title": "Look Back Before You Change: Exploring Multimodal LLM Feedback for Training-free Open-Vocabulary Change Detection",
+    "url": "http://arxiv.org/abs/2611.38701v1",
+    "authors": [
+      "Qirui Guo",
+      "Libo Wang",
+      "Yuanchao Su",
+      "Xianping Ma",
+      "Xiaokang Zhang"
+    ],
+    "published": "2026-11-28",
+    "abstract": "Open-vocabulary change detection (OVCD) localizes changes specified by natural language queries in bi temporal remote sensing imagery. However, visual simi larities between land-cover categories and cross-temporal appearance variations can cause foundation models to mis judge target category or mask coverage, leading to false positives or false negatives. We propose LookBackOVCD, a training-free OVCD framework that uses feedback from a multimodal large language model (MLLM) to correct ini tial predictions before temporal comparison. The MLLM reviews both original images and relevant local regions to reassess target predictions by examining object attributes, surrounding context, and mask coverage. The resulting feedback guides local corrections to semantic responses and prompts a segmentation model to generate or refine masks in each image. A shared evidence pool stores and reuses observations for reference in subsequent judgments. The updated predictions are then compared across dates to produce the change map. Experiments on LEVIR-CD, WHU-CD, SECOND, and SC-SCD demonstrate that Look BackOVCD outperforms existing training-free methods in both building and multi-class change detection.",
+    "categories": [
+      "foundation_model"
+    ],
+    "architectures": [
+      "LLM"
+    ],
+    "applications": [
+      "Segmentation",
+      "Detection",
+      "Forecast"
+    ]
+  },
+  {
+    "title": "Neurosymbolic disaster assessment from satellite imagery",
+    "url": "http://arxiv.org/abs/2611.37905v1",
+    "authors": [
+      "Arushi Gupta",
+      "Tianyuan Huang",
+      "Zhecheng Wang",
+      "Joy Hsu",
+      "Jiajun Wu"
+    ],
+    "published": "2026-11-27",
+    "abstract": "After disasters, responders use satellite imagery to quickly assess damage and guide response at scale. As priorities evolve, they need timely answers about affected areas, such as how many homes were destroyed or the density of blocked roads. Yet answering these questions accurately and efficiently remains challenging. Here, we introduce SIREN, a neurosymbolic framework that predicts properties of entities such as buildings and roads from satellite imagery and combines these predictions through explicit reasoning to answer diverse questions. Across 15 disasters spanning six types, SIREN estimates counts more accurately than state-of-the-art remote-sensing foundation models and frontier vision-language models, reducing error by 7.7-28.9% on questions that combine multiple conditions. By reusing intermediate results across questions, SIREN reduces model computation by 4.4-27.7-fold compared with baselines. SIREN also learns effectively from limited annotations and transfers to three disasters without event-specific calibration. Ultimately, SIREN provides an accurate, efficient and flexible approach to disaster assessment.",
+    "categories": [
+      "foundation_model",
+      "remote_sensing"
+    ],
+    "architectures": [
+      "LVM"
+    ],
+    "applications": [
+      "Forecast"
+    ]
+  },
+  {
+    "title": "LunarGloc: Direct Lunar Global Localization with Renderer in the Loop",
+    "url": "http://arxiv.org/abs/2611.36614v1",
+    "authors": [
+      "Chee-Kheng Chng",
+      "Sarah Dickinson",
+      "Ono Tatsuharu",
+      "Marcus M\u00e4rtens",
+      "Yasuko Kasai",
+      "Yukihiro Takahashi",
+      "Tat-Jun Chin"
+    ],
+    "published": "2026-11-26",
+    "abstract": "Remote sensing of the Moon's surface from orbit is vital to further our understanding of its composition and support future exploration. Advanced remote sensors however require highly accurate positioning of the Moon-orbiting spacecraft that radar tracking from Earth is unable provide due to the distances involved. Vision-based navigation has emerged as a compelling approach to achieve lunar global localization. However, existing approaches rely on detecting and matching natural landmarks on the surface such as craters, which are impractical over landmark-poor regions and brittle due to the need to accurately detect and segment the observed landmarks. In this paper, we propose a direct lunar global localization method that employs all pixel information in the query image to determine the pose of the spacecraft. Central to our method is using a physically accurate lunar rendering engine and a pretrained foundation model to overcome the sim-to-real gap to achieve robust matching across diverse lunar terrains. An efficient Monte Carlo algorithm that conducts global search with the renderer in the loop is developed to precisely localize the query image. Results on a novel real lunar image dataset indicates the accuracy and computational efficiency of our method.",
+    "categories": [
+      "foundation_model"
+    ],
+    "architectures": [],
+    "applications": [
+      "Tracking"
+    ]
+  },
+  {
+    "title": "GeoDINO: A Unified Geometry-Aware Framework for Multimodal Remote Sensing Semantic Segmentation Across Domains",
+    "url": "http://arxiv.org/abs/2611.36058v1",
+    "authors": [
+      "Shufan Cheng",
+      "Huatao Shang",
+      "Liang Yin",
+      "Jiaxuan Fang",
+      "Zequan Wang",
+      "Yitong Liu"
+    ],
+    "published": "2026-11-26",
+    "abstract": "Optical imagery and digital surface models (DSMs) provide complementary appearance and geometric cues for remote sensing semantic segmentation. In practice, pixel-wise labels are costly and cover only a few regions, so segmentation trained on labeled regions has to be accurate both on these regions and on new regions without labels. However, existing multimodal segmentation methods, including recent foundation-model-based ones, focus mainly on in-domain accuracy and pay less attention to generalization across domains, whereas domain generalization (DG) methods target cross-domain generalization but are designed mainly for single-modal optical imagery. To this end, we propose GeoDINO, a unified geometry-aware and parameter-efficient framework that learns from a single labeled source domain and remains accurate both in-domain and on unseen target domains. GeoDINO uses DSM geometry to guide a frozen DINOv3 encoder: GeoPrior derives pairwise structural relations from the DSM, and geometry-aware low-rank adaptation (GeoLoRA) injects them as an attention bias into the optical branch during parameter-efficient fine-tuning (PEFT). A deformable sparse cross-attention (DeSCA) module then selects which cross-modal interactions are fused, and a multimodal masked image modeling (mmMIM) objective with random single-modality masking trains the model under incomplete observations. On five in-domain tasks on ISPRS Vaihingen, ISPRS Potsdam, and MMHunan, GeoDINO improves mean intersection over union (mIoU) by 1.20% on average over existing single-modal and multimodal segmentation methods. On eight cross-domain tasks covering region shift, spectral shift, and their combination, it improves mIoU by 1.23% on average over source-only domain-adaptation architectures, single-modal remote sensing DG models, and same-framework PEFT variants.",
+    "categories": [
+      "foundation_model"
+    ],
+    "architectures": [],
+    "applications": [
+      "Segmentation"
+    ]
+  },
+  {
+    "title": "Luniris: A Support-Conditioned Multimodal Foundation Model for Lunar Remote Sensing",
+    "url": "http://arxiv.org/abs/2611.35644v1",
+    "authors": [
+      "Adam Ren",
+      "Yuxuan Li",
+      "Jinhan Li",
+      "Huanzhang Qiu",
+      "Zhisheng Chen",
+      "Jinqi Zhao",
+      "Zhong Lu"
+    ],
+    "published": "2026-11-26",
+    "abstract": "Multimodal lunar observations provide complementary information about surface morphology, composition, and physical properties, yet their coverage and effective spatial resolutions remain heterogeneous after spatial alignment. We propose Luniris, a lunar remote sensing foundation model that addresses both challenges through cross-modal masked pretraining. Evidence handles incomplete coverage by explicitly modeling hierarchical observation support to distinguish valid measurements from missing data and condition encoding, attention, and reconstruction target selection. Resolution-Supported Reconstruction (RSR) addresses resolution mismatch by adapting auxiliary supervision to the effective resolutions of targets and colocated valid visible observations, introducing coarser reconstruction constraints when the visible observations are coarser than the target. Evaluation on the Moonstone Benchmark and SomBench spans ten tasks covering classification, regression, segmentation, and detection. Luniris achieves the best performance among the evaluated models on multiple tasks and remains competitive across both benchmarks. Matched-data comparisons and component ablations further support the benefits of its pretraining design.",
+    "categories": [
+      "foundation_model"
+    ],
+    "architectures": [],
+    "applications": [
+      "Segmentation",
+      "Detection",
+      "Classification",
+      "Regression"
+    ]
+  },
+  {
+    "title": "Enhancing Maritime Domain Awareness using Latent Space Representations",
+    "url": "http://arxiv.org/abs/2611.34899v1",
+    "authors": [
+      "Rikard Vinge",
+      "Miguel A. Belenguer-Plomer",
+      "Isabelle Wittmann",
+      "Octavian Dumitru",
+      "Michele Lazzarini",
+      "Sergio Albani",
+      "Conrad M Albrecht"
+    ],
+    "published": "2026-11-25",
+    "abstract": "This work presents a novel application of Earth Observation (EO) embeddings for Maritime Domain Awareness (MDA) from the perspective of the geospatial foundation model TerraMind. By operating directly on compressed latent-space representations rather than on the original Sentinel-1 imagery, this approach directly addresses the data gravity bottleneck that increasingly constrains operational EO processing, in line with the objectives of the Embed2Scale project. In particular, linear and non-linear probing of compressed embeddings, latent space representations of synthetic aperture radar (SAR) imagery, is used to detect, localise, and characterise vessels from Sentinel-1 GRD images. Vessel detection achieves a ROC-AUC of 0.95, while vessel localisation has a median error of around 300 m for vessels longer than 100 m, and vessel AIS type-code classification achieves 62% accuracy for the majority classes. The latter, however, is highly correlated with vessel length. These results reveal both the potential and current limitations of Geospatial Foundation Models (GeoFMs) when applied to fine-grained MDA understanding in real-world scenarios.\n  Additionally, a new maritime remote sensing dataset is released, pairing about 2,000 Sentinel-1 images with temporally aligned AIS signals from commercial vessels. Through manual inspection, each candidate sample was verified for bounding-box quality and for consistency between the AIS-reported vessel length and the observed vessel extent, cross-checking vessel identity and location against publicly available vessel records and, where available, photographs. The dataset was made ready for use with the NeuCo-Bench neural compression benchmark framework, publicly available on HuggingFace through https://huggingface.co/datasets/embed2scale/S1-single-ship-downstream .",
+    "categories": [
+      "foundation_model",
+      "remote_sensing"
+    ],
+    "architectures": [],
+    "applications": [
+      "Detection",
+      "Classification"
+    ]
+  },
+  {
+    "title": "Assessing the Physical Interpretability of AlphaEarth Foundation Embeddings Through Multi-Sensor Satellite Time-Series Benchmarking for Agricultural Mapping",
+    "url": "http://arxiv.org/abs/2611.34019v1",
+    "authors": [
+      "El Houcine El Moussaoui",
+      "Chouaib El Hachimi",
+      "Sa\u00efd Khabba",
+      "Salwa Belaqziz",
+      "Bouchra Ait Hssaine",
+      "Abderrahman Lahrouni",
+      "Salah Er-Raki",
+      "Abdelghani Chehbouni"
+    ],
+    "published": "2026-11-25",
+    "abstract": "Accurate and dynamic maps of agricultural LULC are important for agricultural water resource management, particularly in areas where water scarcity is prevalent, such as Morocco. Here, we evaluate the utility of AlphaEarth Foundation Model (AEF) embeddings for agricultural LULC and irrigation-type mapping in Morocco. AEF embeddings were compared to single-date and time-series remote-sensing features using three machine-learning classifiers: XGBoost, CatBoost, and TabPFN. We also evaluated whether AEF embeddings can: (a) provide an efficient and transferable alternative to conventional direct use of Earth observation products and (b) reconstruct biophysical information. Results showed that multi-temporal feature time series achieved the highest performance, with accuracies of 0.93 for agricultural LULC and 0.87 for irrigation-type mapping when using TabPFN. However, AEF embeddings yielded comparable results, achieving accuracies of 0.91 for agricultural LULC and 0.85 for irrigation-type mapping, while reducing the need for extensive data processing and manual feature engineering typically required for satellite products. Spatial LULC mapping using TabPFN achieved comparable overall accuracies (0.85-0.86) across the three feature configurations, but revealed substantial differences in mapped tree cover, ranging from 14.57% for surface reflectance to 29.79% for AFE. Physical probing revealed that AEF embeddings strongly encode spectral indices (A30-SWIR: rho=0.58-0.67), (A38-NDMI: rho=-0.72), vegetation (A49-NDVI: rho = 0.72-0.73), and SAR structure (A25-VH: rho = 0.71). Future research should focus on enhancing the interpretability of embedding-based approaches by incorporating physical knowledge to develop more transparent and trustworthy AI systems for agricultural applications.",
+    "categories": [
+      "foundation_model",
+      "remote_sensing"
+    ],
+    "architectures": [],
+    "applications": []
+  },
+  {
+    "title": "HS-OVSeg: Multi-Granularity Open-Vocabulary Semantic Segmentation in Remote Sensing via Heterogeneous Supervision",
+    "url": "http://arxiv.org/abs/2611.32518v1",
+    "authors": [
+      "Wei Huang",
+      "Chenying Liu",
+      "Xudong Kang",
+      "Xiao Xiang Zhu"
+    ],
+    "published": "2026-11-24",
+    "abstract": "Open-vocabulary semantic segmentation (OVSS) enables flexible, text-driven mapping of remote sensing (RS) imagery beyond predefined categories. Despite advances in segmentation foundation models, RS-OVSS remains constrained by the scarcity of large-scale, semantically diverse datasets with accurate pixel-level annotations. Meanwhile, existing RS datasets contain abundant scene- and object-level annotations that offer valuable semantic information but lack precise pixel-wise supervision. To exploit these complementary sources, we propose HS-OVSeg, a unified training framework that integrates heterogeneous scene-, object-, and pixel-level supervision for RS-OVSS. Specifically, we generate pixel-wise pseudo-labels using SAM3, conditioned on scene-level class names and object-level class names with bounding boxes. Combined with ground-truth semantic masks, these pseudo-labels enable joint training across all three annotation granularities through LoRA-based fine-tuning of SAM3. Our unified training spans 20 RS datasets, including 3 scene classification, 4 object detection, and 13 semantic segmentation datasets, with 1,000 images from the 7 classification and detection datasets manually annotated for pixel-level evaluation. HS-OVSeg substantially outperforms existing RS-OVSS models across both the 20 training-source and 5 held-out datasets, demonstrating strong multi-granularity segmentation capabilities under heterogeneous supervision. The code will be publicly available upon publication.",
+    "categories": [
+      "foundation_model"
+    ],
+    "architectures": [],
+    "applications": [
+      "Segmentation",
+      "Detection",
+      "Classification"
+    ]
+  },
+  {
+    "title": "Analemma $\\infty$: A Temporal Benchmark for Geospatial Foundation Models",
+    "url": "http://arxiv.org/abs/2611.34240v1",
+    "authors": [
+      "Alex L\u00f3pez-Cifuentes",
+      "Laura Mart\u00ednez-Ferrer",
+      "Juan Ignacio Bravo P\u00e9rez-Villar"
+    ],
+    "published": "2026-11-25",
+    "abstract": "Satellite time series capture how land surfaces change over time. Pixel-wise temporal foundation models read a year of satellite observations per pixel, yet public benchmarks lack a temporal axis or subsample it to a few dates. We introduce Analemma, a temporal benchmark of six datasets that carry every 10 and 20 m Sentinel-2 band and a time series spanning a growing season, completed where their releases omit geometry, dates, or cloud masks. One frozen-encoder protocol evaluates all models across label ratios and three seeds, with two baselines without pretraining. The TESSERA model ranks first overall. A from-scratch model on monthly composites outranks every foundation model except OlmoEarth v1.3-Base, suggesting that temporal input explains most of the performance. Three evaluation choices left unstated by the source publications each shift TESSERA v1 by 7.6 to 18.6 mIoU, against top-two gaps of 0.6 to 2.8. Data, harness and leaderboard will be publicly released soon.",
+    "categories": [
+      "foundation_model"
+    ],
+    "architectures": [],
+    "applications": []
+  },
+  {
+    "title": "geo-eval-harness: An Evaluation Harness for Geospatial Foundation Models",
+    "url": "http://arxiv.org/abs/2611.33990v1",
+    "authors": [
+      "Nils Lehmann",
+      "Caleb Robinson",
+      "Isaac Corley",
+      "Jennifer Marcus",
+      "Inbal Becker-Reshef",
+      "Juan M. Lavista Ferres",
+      "Hannah Kerner"
+    ],
+    "published": "2026-11-25",
+    "abstract": "Geospatial foundation model (GFM) research papers are plagued by inconsistent evaluation settings (e.g., different pre-processing and probes), making it difficult to separate performance from evaluation choices. We propose geo-eval-harness}, an open-source framework for controlled model comparisons. We use this harness to evaluate 100 GFMs and general vision models on 6 classification and 14 segmentation datasets, using multiple probes on frozen or low-rank-adapted encoders. We show that under controlled evaluation, general vision backbones are competitive on RGB classification and high-resolution segmentation, but GFMs shine on multispectral tasks. When we compare any two of the top-ten classification models on a single dataset, their 95% confidence intervals overlap 73% of the time. We show that bigger models are not always better: inference FLOPs correlate weakly with segmentation performance. Moreover, translating inference compute into large-area mapping workloads shows how small accuracy differences have outsized deployment cost differences: with frozen encoders on SpaceNet2, a 0.9-point mIoU difference corresponds to 5.9x the compute and days of additional projected GPU time. Our findings stress the importance of comparing models under explicit and fixed settings, and reporting uncertainty and deployment compute alongside accuracy. Our geo-eval-harness makes controlled experiments easy, fast, and fully reproducible. We release the code, configurations, and results at https://github.com/torchgeo/geo-eval-harness.",
+    "categories": [
+      "foundation_model"
+    ],
+    "architectures": [],
+    "applications": [
+      "Segmentation",
+      "Classification"
+    ]
+  },
+  {
+    "title": "Bridging Transferability and Discriminability via Positive-Unlabeled Domain Adaptation for Building Damage Mapping Across Disaster Events",
+    "url": "http://arxiv.org/abs/2611.33790v1",
+    "authors": [
+      "Qirui Wang",
+      "Hengwei Zhao",
+      "Xiaoshu Yang",
+      "Jingtao Li",
+      "Bo Li",
+      "Sorin Popescu",
+      "Rusty Feagin",
+      "Wenzhe Jiao"
+    ],
+    "published": "2026-11-25",
+    "abstract": "Mapping the damage to buildings following natural and human-caused disasters is essential for disaster response and humanitarian assistance. However, differences in hazard types, geographic environments, building characteristics, and imaging conditions cause cross-event distribution shifts that limit the generalization of deep learning models to new disaster events, even for geospatial foundation models (GFMs) pretrained on extensive Earth observation data. Unsupervised domain adaptation (UDA) can mitigate these shifts, but adaptation remains challenging when damage-proportion and damage-appearance shifts coexist and interact. We identify enhancing target-domain discriminability as key to addressing this challenge. To this end, inspired by positive-unlabeled (PU) learning, we introduce positive-unlabeled domain adaptation, a paradigm that incorporates PU weak supervision to enhance target-domain discriminability, requiring only a few labeled damaged buildings in the target domain. Building upon this straightforward intuition, we develop Positive-ANchored Domain Adaptation (PANDA), comprising two complementary and mutually reinforcing components: Pairwise Alignment with Intra-class Robustness (PAIR) for discriminative representation learning and Refine Gate and Verifier (RAV) for supervision refinement. On a global-scale multi-disaster benchmark, PANDA generally outperforms representative domain adaptation and PU learning methods. Results on the 2025 Los Angeles wildfires show its effectiveness in new disaster scenarios with few labeled damaged buildings. Further experiments demonstrate the potential of integrating PANDA with GFMs for cross-event adaptation. These findings highlight PANDA's practical potential for rapid, reliable, and cross-event building damage mapping.",
+    "categories": [
+      "foundation_model"
+    ],
+    "architectures": [],
+    "applications": []
+  },
+  {
+    "title": "Benchmarking Geospatial Foundation Models under Calibrated Label Errors",
+    "url": "http://arxiv.org/abs/2611.30215v1",
+    "authors": [
+      "Mollah Md Saif",
+      "Showrin Rahman",
+      "Anindya Majumder",
+      "Sowad Rahman",
+      "Md. Golam Rabiul Alam"
+    ],
+    "published": "2026-11-23",
+    "abstract": "Earth-observation labels from maps, older products or hurried annotation arrive misaligned, coarse, loosely outlined or incomplete. Geospatial foundation models (GFMs) are nevertheless benchmarked with labels taken as correct. A practitioner therefore cannot tell which encoder to choose when the labels are imperfect. We present a benchmark protocol for fine-tuning under such labels. Four spatially structured error types are calibrated to equal label mIoU and applied identically to every model and seed. Every contrast is paired and read against an equivalence margin of $\\pm 3$ points and a minimum detectable effect. We apply it to nine encoders, six decoder heads and ten datasets. In an exploratory reading at a matched learning rate the satellite-pretrained and web-pretrained DINOv3 encoders are equivalent within the margin on 8 of 9 datasets. Multispectral GFMs and an ImageNet ResNet-50 are equivalent within the margin on about half of them. Labels with random offsets cost the least at equal label quality. Under other decoder heads the verdicts mostly hold on FLAIR-2 and are decoder dependent on HLS Burn Scars. On four of five real label pairs the real label costs more than its matched simulated type. No choice of pretraining data makes an encoder consistently more robust, so the encoder is better chosen by its accuracy under imperfect labels.",
+    "categories": [
+      "foundation_model"
+    ],
+    "architectures": [
+      "ResNet"
+    ],
+    "applications": []
+  },
+  {
+    "title": "Geospatial foundation models and deep learning for climate resilience: a review of transfer, uncertainty and decision readiness",
+    "url": "http://arxiv.org/abs/2611.30198v1",
+    "authors": [
+      "Parastoo Farajpoor",
+      "Mohammadreza Narimani"
+    ],
+    "published": "2026-11-23",
+    "abstract": "Geospatial foundation models can reuse information learned from large Earth-observation archives, but their value for climate resilience depends on whether that information transfers to unfamiliar events, regions and observing conditions. This review connects advances in deep learning with the evidence needed for hazard monitoring and early warning. A descriptive audit of 137 full-text hazard-application studies is interpreted alongside a separate corpus of 37 model and benchmark records. Ninety-eight application studies reported an out-of-distribution experiment, whereas headline evaluations included held-out events in 31 studies, regions in 25 and sensors in only two. None of the ten studies coded for geospatial foundation-model fine-tuning used sensor holdout as a headline test. Uncertainty-related methods were recorded in 16 studies, including two with explicitly calibrated probabilistic output. These overlapping counts describe evaluation practice within the coded corpus, not a ranking of model families. We distinguish Earth-observation representation learning from atmospheric forecasting and examine how labels, observability, forecast lead time and decision requirements constrain their contribution across flood, wildfire, drought, heat, cryosphere and cascading-hazard applications. We then develop a decision-backward evaluation framework: define the action and information available when it must be taken, reproduce the relevant shift, retain a matched task-specific baseline, and report misses, false alarms, reliability and end-to-end latency. The framework turns transferability from a broad model claim into a testable requirement for climate adaptation and risk management.",
+    "categories": [
+      "foundation_model"
+    ],
+    "architectures": [],
+    "applications": [
+      "Forecast"
+    ]
+  },
+  {
+    "title": "Multimodal Spatio-Temporal Summarization of Localized Image Sequences",
+    "url": "http://arxiv.org/abs/2611.37277v1",
+    "authors": [
+      "Nicolas Schuler",
+      "Janik Kurtz",
+      "F\u00e9licia Teferle",
+      "J\u00fcrgen Graf"
+    ],
+    "published": "2026-11-27",
+    "abstract": "Summarization and highlight detection are essential for processing the expanding volume of multimodal data in robotics and autonomous navigation. While recent methods rely on pre-trained embeddings and transformer architectures via end-to-end learning or fixed heuristics, these can be difficult to adapt to domain-specific requirements or user-specific selection preferences. This paper introduces a modular framework that integrates visual and textual embeddings with temporal and geospatial metadata through individual scoring functions, enabling customizable keyframe extraction and visual summarization of localized recordings. We evaluate the proposed approach on a custom dataset comprising a single trajectory and show that different weight configurations yield different frame selections, illustrating how the proposed subscores influence characteristics of the generated visual summary within this experimental setting. A perturbation-based sensitivity analysis further characterizes the response of the frame selection process to changes in individual weights and reveals broadly consistent sensitivity patterns across the examined perturbation magnitudes. Code, example videos and images, anonymized example data, evaluation metrics, and experimental results are available at https://datahub.rz.rptu.de/hstr-csrl-public/publications/multimodal-spatio-temporal-summarization",
+    "categories": [
+      "foundation_model"
+    ],
+    "architectures": [
+      "Transformer"
+    ],
+    "applications": [
+      "Detection"
+    ]
+  },
+  {
+    "title": "Tissot indicatrix for location encoders: Characterizing local distortion in learned geographic embeddings",
+    "url": "http://arxiv.org/abs/2611.29249v1",
+    "authors": [
+      "Guofeng Cao",
+      "Gengchen Mai"
+    ],
+    "published": "2026-11-22",
+    "abstract": "With the increasing adoption of geographic artificial intelligence, location encoders are widely used to map geographic coordinates to learned embeddings for tasks in Earth observation and geospatial modeling. Similar to map projections, location encoders can distort geographic space, that is, equal-distance displacements in different directions can result in unequal embedding changes. However, such distortion remains largely unexamined, and it can propagate into downstream applications. We adapt Tissot's indicatrix, a cartographic tool for map projection distortion, to characterize this distortion. At each location, we compare encoder outputs at equal distances in 32 directions and fit a tensor, represented by an ellipse, whose elongation (anisotropy) and orientation describe the local distortion. The fit requires only encoder outputs without access to model internals and is validated against references with known geometry. By applying the method to thirteen released checkpoints of five encoder families, we find that distortions vary across space and inherit the input geometry to varying degrees, closely in GeoCLIP with its Equal Earth input (anisotropy correlation of 0.88) and weakly or moderately in the other encoders. The distortion also affects the locations an encoder treats as neighbors. Within 1km of 20 query sites, the 40 nearest neighbors in geographic and embedding space overlap by a median of only 57.5--87.5% across the checkpoints, while the fitted ellipses select exactly the same embedding neighbors in 265 of 299 comparisons. These findings provide a geographic basis for assessing location encoders, and the accompanying eTissot package implements the methods for user-specified encoders.",
+    "categories": [
+      "foundation_model"
+    ],
+    "architectures": [],
+    "applications": []
+  },
+  {
+    "title": "SynSAR: A Scene-Scale Physics-Based SAR Simulator and Dataset for Remote Sensing",
+    "url": "http://arxiv.org/abs/2611.40899v1",
+    "authors": [
+      "Jian Song",
+      "Hongruixuan Chen",
+      "Hao Zheng",
+      "Pengyu Dai",
+      "Yafei Ou",
+      "Yuzeng Chen",
+      "Songxiao Yang",
+      "Junjue Wang",
+      "Junshi Xia",
+      "Ryo Natsuaki",
+      "Naoto Yokoya"
+    ],
+    "published": "2026-11-30",
+    "abstract": "Synthetic aperture radar (SAR) images the Earth by day and night and through clouds, but very-high-resolution (VHR) SAR analysis remains limited by scarce reliable supervision. Synthetic data offer a remedy, but SAR appearance is determined by 3D structure, acquisition geometry, and microwave scattering: optical-to-SAR translation typically models none of these explicitly, and many physics-based simulators focus on isolated targets or predefined scenes. We present SynSAR, a scene-scale physics-based SAR simulator for generating deep-learning training data. It builds procedural 3D worlds, square synthetic scenes of terrain, buildings, roads, and vegetation, and forms X-band SAR images through GPU ray tracing, explicit coherent multi-bounce returns, statistical sub-resolution scattering, and band-limited image formation. It agrees with analytic and statistical references for layover, radar cross sections, and speckle. Each world provides paired optical imagery, land cover maps, height, and validity-aware dense SAR-optical correspondences. Our dataset comprises 11,847 worlds of 154 x 154 m for land cover mapping and height estimation and 198 of 512 x 512 m for registration, with typical resolutions of 0.25-1.4 m. Trained only on SynSAR and tested on real benchmarks, five SAR-optical matchers outperform their counterparts trained on co-registered real pairs by at least 3.5 points in success rate within 10 pixels, and height models outperform cross-city real-trained baselines by 0.74-1.32 m in MAE. Adding SynSAR to limited real supervision improves all three tasks. Controlled experiments reveal how imaging mechanisms affect each task, and digital twins show that SynSAR, unlike a translation baseline, follows the real acquisition geometry. We will release the synthetic dataset and the training and evaluation code.",
+    "categories": [
+      "remote_sensing"
+    ],
+    "architectures": [],
+    "applications": []
+  },
+  {
+    "title": "SIAMBA: A Pseudo-Siamese Mamba-based Deep Learning Network for Multimodal Flood Change Detection",
+    "url": "http://arxiv.org/abs/2611.30938v1",
+    "authors": [
+      "Muhammad Fasih Ishfaq",
+      "Giulio Weikmann",
+      "Lorenzo Bruzzone"
+    ],
+    "published": "2026-11-23",
+    "abstract": "Flood change detection from bi-temporal multispectral and synthetic aperture radar (SAR) images is essential for rapid disaster response. In this context, Sentinel-2 multispectral imagery provides discriminative spectral observations, whereas Sentinel-1 SAR provides weather-independent structural information. Using these modalities jointly requires modelling temporal evidence while accounting for cross-modal heterogeneity. In particular, change detection is complicated by cloud contamination, illumination variability, acquisition geometry and speckle, and heterogeneous land-cover responses. To address these challenges, we propose SIAMBA, a pseudo-siamese Mamba-based network for bi-temporal flood change detection from paired Sentinel-1 and Sentinel-2 observations. SIAMBA uses dedicated modality-specific encoders with dual-pooling squeeze-and-excitation recalibration and selective state-space processing for long-range spatial context. A gated cross-modal change module derives absolute, signed, and relative log-ratio differences at multiple semantic levels, and attention-refined skip connections support progressive multi-scale decoding. Experiments are carried out on OMBRIA benchmark, which includes an independent test set and geographically diverse subsets in France, Albania, Guyana, and Timor. SIAMBA achieves 81.98% IoU, and 93.57% OA on the independent test set, reaching the highest values in the considered comparison. It also provides the highest unweighted average IoU and OA across four regional subsets spatially disjuncted. These results indicate that combining selective state-space contextual modelling with gated multiscale discrepancy learning effectively improves flood change mapping across the evaluated geographic settings.",
+    "categories": [
+      "remote_sensing"
+    ],
+    "architectures": [],
+    "applications": [
+      "Detection"
+    ]
+  },
+  {
+    "title": "Citywide building structural system mapping from sparse field data using satellite data and machine learning",
+    "url": "http://arxiv.org/abs/2611.38238v1",
+    "authors": [
+      "Javier Sempere-Hern\u00e1ndez",
+      "Miguel Ure\u00f1a-Pliego",
+      "Beatriz Gonz\u00e1lez-Rodrigo",
+      "Beatriz Moya",
+      "Sebastian Rodriguez",
+      "Francisco Chinesta",
+      "Miguel Marchamalo-Sacrist\u00e1n"
+    ],
+    "published": "2026-11-27",
+    "abstract": "Seismic exposure inventories are essential bottlenecks for accurate seismic risk assessment and are often incomplete in many regions of the world where building information is scarce or not digitized. This study benchmarks and selects the best machine learning classification model to infer the structural system at the individual building scale from accessible data in three Latin American cities: Guatemala City, San Jos\u00e9 (Costa Rica), and Santo Domingo (Dominican Republic). For this purpose, worldwide available geospatial data is employed, deriving cost-effective attributes from remote sensing and footprint geometry. Thus, transferability is assessed within and between cities and countries. Within-city accuracy varies widely between cities, mainly with how balanced and how distinct the structural classes of each city are. Transfer to other cities and districts without local training labels outperforms majority-class baselines but is mostly less effective than within-city prediction, and it cannot predict structural systems absent from the training data, such as adobe in Guatemala City. A single model trained on the combined data of the three cities performs close to the city-specific models, and labeling more buildings in a city improves its model only slightly once a few hundred labels are available. These findings show the potential of machine learning based on globally available geospatial attributes to expand seismic exposure inventories, while highlighting the need for local validation.",
+    "categories": [
+      "remote_sensing"
+    ],
+    "architectures": [],
+    "applications": [
+      "Classification",
+      "Forecast"
+    ]
+  },
+  {
+    "title": "Resource-Efficient Multimodal Fusion for Early Rice Blast Forecasting in Sustainable Agriculture",
+    "url": "http://arxiv.org/abs/2611.33237v1",
+    "authors": [
+      "Shubhajyoti Das",
+      "Pritam Bikram",
+      "Arindam Biswas",
+      "Samrat Paul",
+      "Parimal Sinha",
+      "Bhargab B. Bhattacharya"
+    ],
+    "published": "2026-11-24",
+    "abstract": "Resource-efficient artificial intelligence has become increasingly important for sustainable agriculture, where timely disease forecasting must be achieved under computational and energy constraints. Early estimation of rice blast can enhance food security by optimizing crop management practices while reducing excessive pesticide use. However, existing frameworks often suffer from high computational overhead and limited capability to model the complex spectral-temporal dependencies present in heterogeneous meteorological and remote sensing data. To address these challenges, this paper proposes a lightweight multimodal fusion framework comprising an attentive positional encoding-based Transformer and a convolutional neural network (CNN)-embedded gated recurrent unit (GRU) for efficient spectral-temporal representation learning. The attention-enhanced positional encoding assigns adaptive importance to sequential meteorological tokens, enabling effective modelling of temporal characteristics. In parallel, the lightweight CNN extracts discriminative spectral features, while the GRU captures temporal dynamics from remote sensing imagery acquired over two time-instances. A multimodal fusion layer integrates these heterogeneous representations to forecast rice blast risk 5-10 days before symptom manifestation across diverse agro-climatic zones. Extensive experiments demonstrate that the proposed framework outperforms state-of-the-art methods, achieving a validation accuracy of 96.93% and an F1-score of 95.79%. In addition to its predictive performance, the lightweight multimodal architecture substantially reduces computational complexity, inference latency, and carbon emissions, making it an energy-efficient solution for large-scale disease forecasting. The proposed framework provides a practical foundation for resource-efficient artificial intelligence in sustainable agriculture.",
+    "categories": [
+      "remote_sensing"
+    ],
+    "architectures": [
+      "CNN",
+      "Transformer"
+    ],
+    "applications": [
+      "Forecast"
+    ]
+  },
+  {
+    "title": "An Integrated Remote Sensing and Machine Learning Framework for Mapping Hazard Associated with Leached Metals",
+    "url": "http://arxiv.org/abs/2611.32505v1",
+    "authors": [
+      "Salman Karim",
+      "Bahareh Nojabaei",
+      "Hosein Foroutan"
+    ],
+    "published": "2026-11-24",
+    "abstract": "This study integrates satellite remote sensing, groundwater monitoring, and machine learning to map leached-metal-associated hazards at four coal combustion residual (CCR) sites in Virginia, USA. Constituent-specific groundwater concentrations were expressed as Hazard Quotients (HQ) and combined into a composite Hazard Index (HI). Predictors included Sentinel-2 vegetation indices, biophysical parameters, and spatiotemporal metrics (2019-2025), alongside soil, climate, hydrology, topography, and land cover. Six supervised classifiers were evaluated using spatially separated test blocks, feature-set ablation, and leave-one-site-out testing. Higher HQ coincided with lower vegetation indices in 24 of 33 metal-site combinations near monitoring wells (sign test p = 0.007). Well HI was negatively correlated with CIRE and canopy chlorophyll content at three sites (Spearman rho as low as -0.71). Random Forest achieved within-site HI classification accuracies of 0.768-0.924 and higher-HI-class recall of 0.965-0.999. For 34 constituent-site combinations, HQ classification accuracies ranged from 0.775 to 0.989. Environmental covariates generally contributed more predictive information than vegetation features. Removing vegetation predictors did not reduce performance, and distance to the CCR unit alone performed best at one site. Zero-shot cross-site accuracy declined to 0.734-0.749, no better than the majority-class baseline. These findings demonstrate the potential of integrating satellite observations and environmental data with groundwater measurements for site-calibrated spatial hazard screening. The framework identifies indirect environmental associations rather than directly detecting dissolved metals, highlighting the importance of local calibration and independent validation.",
+    "categories": [
+      "fish_plankton",
+      "remote_sensing"
+    ],
+    "architectures": [],
+    "applications": [
+      "Classification"
+    ]
+  },
+  {
+    "title": "Sequential Monitoring of Image Streams Using Energy Statistics",
+    "url": "http://arxiv.org/abs/2611.30700v1",
+    "authors": [
+      "Shreetama Bhuniya",
+      "Sourav De",
+      "Anik Roy",
+      "Partha Sarathi Mukherjee"
+    ],
+    "published": "2026-11-23",
+    "abstract": "Sequential monitoring of image data is a high-velocity, high-dimensional big data problem in statistics and machine learning, with wide applications in manufacturing industries, satellite imaging, medical diagnostics, and remote sensing. This is a challenging task because image intensity functions are often contaminated by noise and contain discontinuities and other complicated spatial structures. In the literature, a vast majority of image-monitoring methods rely on changes in image intensity values to detect out-of-control images. However, such approaches are often unreasonable in applications where insignificant changes in image contrast or background intensity should not indicate an out-of-control image as long as the boundaries of the image objects remain unchanged. In this article, we propose a nonparametric Phase II image-monitoring procedure based on energy distance that directly monitors changes in the distribution of image boundaries. The proposed method constructs a moving-window energy-distance-based control statistic by comparing the distribution of recently observed image boundaries with that of a fixed in-control reference sample. The central idea behind the proposed boundary-based approach is twofold: first, to reduce the dimensionality of high-resolution images by retaining relevant edge information, and second, to provide a robust monitoring procedure that is less sensitive to insignificant smooth changes in image intensity. The proposed construction offers a computationally efficient distributional approach to image monitoring without requiring a parametric model for out-of-control images. Theoretical justifications and superior performance in numerical comparisons ensure that the proposed control chart can be useful to many researchers and practitioners.",
+    "categories": [
+      "remote_sensing"
+    ],
+    "architectures": [],
+    "applications": []
+  },
+  {
+    "title": "An edge-to-cloud pipeline for near-real-time biological interpretation of echosounder data",
+    "url": "http://arxiv.org/abs/2611.37806v1",
+    "authors": [
+      "Wu-Jung Lee",
+      "Caesar Tuguinay",
+      "Valentina Staneva",
+      "Lloyd Izard",
+      "Soham Butala",
+      "Brandyn M. Lucca",
+      "Alicia A. Billings",
+      "Elizabeth M. Phillips",
+      "John E. Pohl",
+      "Julia E. Clemons"
+    ],
+    "published": "2026-11-27",
+    "abstract": "Near-real-time information from the ocean is crucial for effective monitoring and decision making. During fisheries and ecological surveys, such information can help timely optimization of survey operations to support assessment of the population status and distribution of ecologically and commercially important marine species. Here, we present an end-to-end, edge-to-cloud pipeline that transforms echosounder data into actionable biological information during acoustic-trawl surveys. Built on Echostack, a suite of open-source Python packages for scalable echosounder data processing, the pipeline operates across the ship (\"edge\") and the cloud to deliver near-real-time estimates of fish distribution, abundance, and biomass. On the ship, it ingests raw acoustic data, detects target fish presence using a deep learning model, and transmits detection results, reduced acoustic data products, and biometric data from validation trawls to the cloud. In the cloud, it integrates the acoustic and trawl data to estimate target species abundance and biomass and displays the results in interactive web applications. We demonstrated the pipeline during two large-scale fisheries surveys along the west coast of the U.S. in 2025 and 2026, reducing the latency in delivering initial biological estimates from months to minutes. The pipeline's modular design allows easy adaptation to incorporate different acoustic data analysis algorithms and accommodate other survey configurations. It is also readily extensible to an emerging hybrid survey paradigm in which multiple echosounder-equipped uncrewed surface vehicles collaborate with trawl-capable ships to cover broad survey domains. This development represents a step toward incorporating active acoustics into persistent, low-latency ocean observing strategies.",
+    "categories": [
+      "ocean"
+    ],
+    "architectures": [],
+    "applications": [
+      "Detection"
+    ]
+  },
+  {
+    "title": "Resource-Conditioned Federated Policy Aggregation for Queue-Energy Coupled Maritime IoT",
+    "url": "http://arxiv.org/abs/2611.39935v1",
+    "authors": [
+      "Yuli Liu"
+    ],
+    "published": "2026-11-29",
+    "abstract": "Maritime Internet of Things (IoT) sensing couples information delivery with shared uplink capacity, finite batteries, and sensing-induced backlog. These constraints can favor clients with high delivered information even when their model updates yield low joint policy value. We establish a feasible contribution ranking reversal and a shared-bandwidth externality, and develop resource-conditioned fleet aggregation (RCFA). The server evaluates the uniform aggregate and individual proximal policy proposals through paired fleet rollouts stratified by resource regime. Finite-candidate analysis bounds selection uncertainty and characterizes the variance of paired scores. In ten-seed short- and long-budget experiments, RCFA improves normalized discounted return over a longer-rollout FedProx control by 0.03855 and 0.05159, respectively, under identical simulator-slot and model-payload budgets (Holm-adjusted p = 0.0117). Relative to same-target independent and identically distributed (IID) evaluation, the short-budget gain is 0.00276 (adjusted p = 0.0313), and the independent long-budget gain is 0.00163 (95% confidence interval: [-0.00039, 0.00364]). Both resource regimes are covered in all 520 RCFA rounds. In 50-vessel transfer tests with fixed total bandwidth, short-budget RCFA improves return by 0.07972 over IID (adjusted p = 0.0391). Weather-conditioned replay using buoy records from the National Oceanic and Atmospheric Administration (NOAA) and matched-budget computational profiling further characterize its performance and cost.",
+    "categories": [
+      "ocean"
+    ],
+    "architectures": [],
+    "applications": []
+  },
+  {
+    "title": "OPUS: Selective reuse in continual learning of scientific field operators",
+    "url": "http://arxiv.org/abs/2611.39817v1",
+    "authors": [
+      "Samrendra Roy",
+      "Yoon Pyo Lee",
+      "Kazuma Kobayashi",
+      "Jay Phil Yoo",
+      "Souvik Chakraborty",
+      "Syed Bahauddin Alam"
+    ],
+    "published": "2026-11-29",
+    "abstract": "We introduce OPUS (Operator Primitives for Unified Simulation), a modular unrolled operator library trained sequentially on heterogeneous field pairs. Using source-removal interventions, in which we disable one prior source at a time and refit on identical support fields without target physics labels, we test whether few-example adaptation causally depends on a specific prior source in a sequentially grown seven-task library (V2). Before permanent enrollment of Wave-Gauss, three labeled examples achieve 16.63% mean relative L2 error across 32 paired draws versus 36.49% for scratch training. Across 64 paired draws on the same pre-enrollment checkpoint, the intact library scores 16.80%, disabling the earlier Wave-Layer source raises error by 28.47 percentage points (pp) to 45.27%, and disabling Darcy leaves error nearly unchanged at 16.74% (-0.06 pp). On Acoustic Mazes (24 draws), disabling Acoustic Inclusions raises error from 65.73% to 98.24% (+32.50 pp), whereas disabling Wave-Layer gives 64.38% (-1.36 pp). To map empirical boundaries beyond $32\\times32$ grids, we evaluate two separate higher-resolution architectures (V3 and V4) across multi-physics simulations, global reanalysis, ocean anomalies and ~180k-node unstructured airfoil meshes. At full data, continual and scratch models perform comparably (scratch is marginally lower on four of seven V2 tasks); stored-route replay is exact by construction, whereas re-identification from fresh support can drift; and on unstructured airfoils, frozen learned blocks beat scrambled blocks on velocity at 200 training cases (7.30% versus 8.05%) yet trail a scratch GINO (7.01%) and rank last of four arms at 25 cases. These findings provide controlled evidence of source-specific reuse on related few-example tasks while delineating where frozen reuse trails scratch training.",
+    "categories": [
+      "ocean"
+    ],
+    "architectures": [],
+    "applications": []
+  },
+  {
+    "title": "Flat oceans: vast convex invariance at the end of training",
+    "url": "http://arxiv.org/abs/2611.35280v1",
+    "authors": [
+      "Giulia Lanzillotta",
+      "Thomas Hofmann"
+    ],
+    "published": "2026-11-25",
+    "abstract": "Flatness plays a central role in neural network optimization, Bayesian inference and generalization, yet commonly used characterizations are numerically delicate and limited to local approximations. We discover and characterize flat oceans: large, high-dimensional convex regions in parameter space within which a network's outputs on a given dataset remain exactly or approximately constant. Our analysis starts from an exact decomposition of the non-linear terms in the network response into a polynomial capturing cross-layer interactions and an activation-dependent residual. Differently from prior work, we approach the question of functional invariance constructively. We design procedures to describe flat oceans around any parameter which run in polynomial-time and use simple linear algebra. Our construction is precise and works across several architectures and activation functions. Experiments show that large invariant spaces emerge and persist during training, with sampled directions remaining approximately invariant far beyond generic parameter directions.",
+    "categories": [
+      "ocean"
+    ],
+    "architectures": [],
+    "applications": []
+  },
+  {
+    "title": "LatENSO v1.0: a learned latent state of the tropical Pacific for seasonal ENSO operators and forecasting",
+    "url": "http://arxiv.org/abs/2611.34296v1",
+    "authors": [
+      "Milad Panahi",
+      "Annalisa Bracco"
+    ],
+    "published": "2026-11-25",
+    "abstract": "Here we present LatENSO v1.0, a machine-learning forecast system for the El Ni\u00f1o-Southern Oscillation (ENSO) built around a learned, 32-dimensional state of the tropical Pacific. A Swin-transformer autoencoder compresses thirteen monthly-averaged ocean and atmosphere fields into 32 numbers, trained to reconstruct the fields, with no forecast target. The 32 numbers rebuild the fields as well as O(100) empirical orthogonal functions. Two seasonal operators use this state. The first is the extended nonlinear recharge oscillator (XRO) with two directions of the learned state among its variables; we call it XRO-lat. The second is a Floquet modal operator (FMO) of three damped oscillators, which forecasts a correction added to a least-squares base forecast made from four observed predictors. We evaluate both against the recharge oscillator, XRO and a deep echo-state network (DESN), all refitted on identical data, cross-validation folds and verification windows (1981-2024). Over lead times of 1-18 months, XRO-lat reaches an anomaly correlation coefficient (ACC) of 0.673, the highest of all tropical-Pacific-only (in-domain) systems and statistically indistinguishable from XRO and DESN with their eight remote-basin indices (0.685 and 0.667). From lead 15 to lead 24 it is the most skillful of all systems. Over leads 1-18, the FMO forecast (0.619) is statistically indistinguishable from every in-domain reference model (0.631-0.654). What the FMO adds to its base forecast, 0.054 in ACC, is carried by its Floquet propagation, whose generator consistently holds a prominent quasi-biennial oscillator. At leads 3-9 the FMO trails XRO, DESN and the in-domain XRO, a deficit partly attributable to its base. LatENSO combines competitive skill with trustworthiness: a compact state whose physical content can be inspected, and fully open access to code, weights and data.",
+    "categories": [
+      "ocean"
+    ],
+    "architectures": [
+      "Transformer",
+      "Autoencoder"
+    ],
+    "applications": [
+      "Forecast"
+    ]
+  },
+  {
+    "title": "Sounding the Black Box: Online Training of Embedded Neural Networks in Forward-Only Physical Simulators",
+    "url": "http://arxiv.org/abs/2611.31964v1",
+    "authors": [
+      "Ruiqi Shu",
+      "Tianrun Gao",
+      "Haomin Wen",
+      "Xiaomeng Huang"
+    ],
+    "published": "2026-11-24",
+    "abstract": "Hybrid physics-neural simulators embed neural networks in partial differential equation (PDE) solvers to model unresolved subgrid dynamics while preserving resolved physics and conservation laws. Because closure outputs feed back across time steps, single-step offline regression does not directly minimize multi-step rollout error, motivating online trajectory optimization. Solver backpropagation through time (BPTT) is the standard online solution when solver derivatives are available, yet many operational Fortran and C/C++ simulators expose only non-differentiable, forward-only interfaces. We introduce FORGE (Forward-Only Response and Gauss-Newton Estimation), an online framework that trains embedded networks from forward runs alone by decoupling exact network derivatives from black-box simulator dynamics. Stage I warms up the rollout via a low-dimensional Gauss-Newton step along output-orthonormal weight directions, canceling multi-layer feature drift via a final-layer correction. Stage II perturbs spatial output fields to fit a gain-bounded causal linear response operator across rollout steps, solves for regularized target outputs, and updates all weights via network backpropagation. Across five 2D and 3D benchmarks spanning phase separation, reaction-diffusion, fluid and MHD turbulence, and ocean circulation, FORGE outperforms gradient-free, reinforcement-learning, and emulator-based baselines, cutting coarse-solver test mean squared error (MSE) by 50%-96% in 2D and 70% in 3D, outperforming the strongest forward-only baseline by 16%-69%, and recovering 88%-98% of Solver BPTT's gains. Code is available at https://github.com/ChiyodaMomo01/FORGE.",
+    "categories": [
+      "ocean"
+    ],
+    "architectures": [],
+    "applications": [
+      "Regression"
+    ]
+  },
+  {
+    "title": "JaxNaviSim: A GPU-Accelerated, Data-Driven Simulator and Learning Benchmark for Maritime Navigation",
+    "url": "http://arxiv.org/abs/2611.30600v1",
+    "authors": [
+      "Quang Anh Pham",
+      "Janaka Chathuranga Brahmanage",
+      "Hue Tse Leong",
+      "Akshat Kumar",
+      "Tien Anh Mai",
+      "Siu Loon Hoe",
+      "Venky Shankararaman"
+    ],
+    "published": "2026-11-23",
+    "abstract": "Coordinating vessels through the shared waterways of busy ports grows more challenging as vessel traffic increases. Port authorities need realistic simulations to assess how arrival schedules, anchorage assignments, and routes affect vessel throughput and navigation safety. Existing AIS-based trajectory models predict a vessel's track from its past trajectory in an open-loop fashion. They do not simulate step-by-step responses to other ships or test whether a vessel collides or reaches its goal. To address this problem, we introduce JaxNaviSim, a data-driven simulator and learning benchmark coupling Automatic Identification System (AIS) data with fast, controllable traffic simulation, in which learned models steer vessels through recorded traffic. First, we release a dataset of ~141 million AIS records from over 30K vessels across eight high-density regions of the Singapore Strait, among the world's busiest waterways, with ~6.7 million vessel-hours. Unlike several existing AIS datasets which mostly cover open seas, ours captures close-quarters vessel traffic in the narrow strait. Second, we define a navigation task for each recorded vessel trajectory. A model steers that vessel every 10 s from its recorded state to its anchoring point or region exit, while surrounding ships follow their recorded tracks or are steered by the model. We implement a JAX simulator that runs these tasks in large batches on a GPU. We also incorporate multiple vessel dynamics models and sea surface currents. Finally, we benchmark imitation learning (IL), offline and online RL, and include Predictive Action Refinement (PAR) as a safety baseline that cuts collision rates to 1-3%. The comparison shows that low tracking error does not ensure arrival, and learned policies can reach most destinations yet collide in 20-45% of episodes.",
+    "categories": [
+      "ship_trajectories"
+    ],
+    "architectures": [],
+    "applications": [
+      "Tracking"
+    ]
+  },
+  {
+    "title": "RSReasoner: Reformulating and Auditing Geospatial Reasoning Segmentation",
+    "url": "http://arxiv.org/abs/2611.32536v1",
+    "authors": [
+      "Xu Zhang",
+      "Xinpeng Zhang",
+      "Yunrui Zou",
+      "Hongliang Chen",
+      "Xiaotian Jiang",
+      "Yang Zheng",
+      "Kaitai Guo",
+      "Jimin Liang"
+    ],
+    "published": "2026-11-24",
+    "abstract": "Geospatial reasoning segmentation aims to localize geographic targets from language requiring semantic inference beyond direct visual perception. However, existing benchmarks often operationalize reasoning as category omission while overlooking attribute mixing, which neglects explicit-category reasoning, introduces perceptual shortcuts, and fails to precisely evaluate reasoning capability. To diagnose and address these limitations, we first reformulate geospatial reasoning segmentation along category expression (explicit vs. implicit) and attribute nature (perceptual vs. inferential), and audit 90,708 queries across existing benchmarks to reveal that pure explicit-inferential queries account for only 0.61% whereas 31.98% mix both attribute types. We then develop a three-stage pipeline that harnesses OpenStreetMap attributes while mitigating geometric and semantic noise to construct RSReasoner, a large-scale dataset of 106,610 images with 213,220 reasoning queries, and RSReasoner-Bench, a diagnostic benchmark of 75,400 queries across four canonical types and controlled variants. Extensive experiments demonstrate that RSReasoner-Bench precisely evaluates model capability across multiple dimensions while exposing shortcut behaviors, and fine-tuning on RSReasoner boosts both reasoning and cross-type generalization. Our findings offer key insights for future geospatial reasoning research and benchmark design. Datasets and code will be released at https://github.com/Ricardo-XZ/RSReasoner.",
+    "categories": [
+      "geo_reasoning"
+    ],
+    "architectures": [],
+    "applications": [
+      "Segmentation"
+    ]
+  },
+  {
+    "title": "LimoBench: How Street Smart Are Large Language Models?",
+    "url": "http://arxiv.org/abs/2611.31682v1",
+    "authors": [
+      "Gautam Choudhary",
+      "Jack Peng",
+      "Udesh Kumarasinghe",
+      "Rachel Rafik",
+      "Yousef Hammad",
+      "Ahmed Samy",
+      "Walid G. Aref"
+    ],
+    "published": "2026-11-23",
+    "abstract": "Large language models (LLMs) have transformed how humans interact with information, enabling natural-language interfaces across various domains. They are increasingly deployed for geospatial applications including map-based question answering, location-based services, and natural-language interfaces to spatial databases. But are LLMs truly location-aware, able to reliably interpret and precisely answer location queries involving real-world coordinates, points of interest (POIs), and geospatial distances? To answer this concretely, we present LimoBench, a street-level benchmark of 82 natural-language location queries over seven canonical spatial operations: geocoding, reverse geocoding, routing, directionality, range search, $k$-nearest-neighbor search, and spatial join. The queries are grounded in real map data of West Lafayette, Indiana, and are graded by location and semantic complexity. They are designed to probe LLMs' street-level spatial awareness, from simple lookups to multi-step spatial reasoning. We also present Limo, an approach based on the Model Context Protocol (MCP) that enhances the location awareness of LLMs. Limo grounds LLMs in PostGIS-backed spatial data through a compact set of tools. We find that ungrounded models mostly achieve single-digit accuracy (3.1% for GPT-6 Luna) across different spatial operations. In contrast, the same models achieve near-perfect accuracy (99.3% for GPT-6 Luna) when given access to Limo's spatial tools through MCP. Current LLMs thus have limited and unreliable street-level spatial knowledge, while grounding provides accurate answers at modest overhead (+0.2 s latency, 7.7$\\times$ tokens, and 2.2$\\times$ cost for GPT-6 Luna). We release the benchmark, Limo toolset, and evaluation code to encourage the community to evaluate their own location-aware LLM approaches.",
     "categories": [
       "geo_reasoning"
     ],
